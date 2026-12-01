@@ -1,0 +1,21 @@
+models:
+  - id: mock-avatar
+    name: Offline Avatar Pipeline
+    provider: mock
+    endpoint: local/mock-avatar
+    task: image-audio-to-video
+    required_inputs: [image, audio]
+    optional_inputs: [prompt]
+    output_path: [video, url]
+    output_type: video
+    defaults: {resolution: 720p}
+  - id: example-fal-avatar
+    name: Example fal.ai Avatar Endpoint
+    provider: fal
+    endpoint: replace-with-a-current-endpoint
+    task: image-audio-to-video
+    required_inputs: [image, audio]
+    optional_inputs: [prompt]
+    output_path: [video, url]
+    output_type: video
+    defaults: {resolution: 720p}
